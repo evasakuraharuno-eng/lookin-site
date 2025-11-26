@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LookinAi — Outfit Ready</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <img src="logo.png" alt="LookinAi Logo" class="logo" />
+        <span>LookinAi</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="btn-outline">Homepage</a>
+        <a href="wardrobe.html" class="btn-outline">My Wardrobe</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Outfit Section -->
+  <section class="outfit">
+    <h1>Your Outfit is Ready</h1>
+    <div class="outfit-gallery" id="outfitGallery">
+      <!-- Картинки будуть вставлені через JS -->
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="outfit-actions">
+      <a href="create.html" class="btn-primary">Create Another Outfit</a>
+      <a href="wardrobe.html" class="btn-outline">My Wardrobe</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 LookinAi. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Отримуємо параметри з URL
+    const params = new URLSearchParams(window.location.search);
+    const style = params.get("style");
+    const weather = params.get("weather");
+    const event = params.get("event");
+
+    const gallery = document.getElementById("outfitGallery");
+
+    // Словник відповідностей
+    const outfitMap = {
+      "casual-cold-walk": ["cl5.png", "cl13.png", "cl21.png"],
+      "formal-cold-work": ["cl7.png", "cl15.png", "cl18.png"],
+      "sporty-sunny-walk": ["cl3.png", "cl14.png", "cl18.png"],
+      "trendy-sunny-date": ["cl3.png", "cl14.png", "cl18.png"],
+      "casual-cold-party": ["cl6.png", "cl10.png", "cl19.png"],
+      "casual-sunny-party": ["cl1.png", "cl8.png", "cl21.png"],
+      "formal-sunny-work": ["cl4.png", "cl12.png", "cl21.png"],
+      "trendy-rainy-work": ["cl3.png", "cl17.png", "cl18.png"],
+      "trendy-cold-travel": ["cl6.png", "cl16.png", "cl21.png"],
+      "trendy-sunny-date": ["cl2.png", "cl12.png", "cl20.png"]
+    };
+
+    // Ключ для пошуку
+    const key = `${style}-${weather}-${event}`;
+
+    // Вибираємо картинки
+    const images = outfitMap[key] || ["cl2.png", "cl16.png", "cl18.png"];
+
+    // Виводимо картинки
+    images.forEach(img => {
+      const imageElement = document.createElement("img");
+      imageElement.src = img;
+      imageElement.alt = "Outfit item";
+      gallery.appendChild(imageElement);
+    });
+  </script>
+</body>
+</html>

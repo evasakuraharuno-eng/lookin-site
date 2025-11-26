@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LookinAi — Create Outfit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <img src="logo.png" alt="LookinAi Logo" class="logo" />
+        <span>LookinAi</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="btn-outline">Homepage</a>
+        <a href="wardrobe.html" class="btn-outline">My Wardrobe</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Create Outfit Section -->
+  <section class="create">
+    <h1>Create Your Outfit</h1>
+    <form action="outfit.html" method="get" class="create-form">
+      <!-- Style Selector -->
+      <label for="style">Choose Style:</label>
+      <select id="style" name="style" required>
+        <option value="">-- Select Style --</option>
+        <option value="casual">Casual</option>
+        <option value="formal">Formal</option>
+        <option value="sporty">Sporty</option>
+        <option value="trendy">Trendy</option>
+      </select>
+
+      <!-- Weather Selector -->
+      <label for="weather">Choose Weather:</label>
+      <select id="weather" name="weather" required>
+        <option value="">-- Select Weather --</option>
+        <option value="sunny">Sunny</option>
+        <option value="rainy">Rainy</option>
+        <option value="cold">Cold</option>
+      </select>
+
+      <!-- Event Selector -->
+      <label for="event">Choose Event:</label>
+      <select id="event" name="event" required>
+        <option value="">-- Select Event --</option>
+        <option value="work">Work</option>
+        <option value="party">Party</option>
+        <option value="date">Date</option>
+        <option value="travel">Travel</option>
+        <option value="walk">Walk</option>
+      </select>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn-primary">Show Outfit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 LookinAi. All rights reserved.</p>
+  </footer>
+</body>
+</html>

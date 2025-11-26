@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LookinAi — Upload Item</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <img src="logo.png" alt="LookinAi Logo" class="logo" />
+        <span>LookinAi</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html" class="btn-outline">Homepage</a>
+        <a href="wardrobe.html" class="btn-outline">My Wardrobe</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Upload Section -->
+  <section class="upload">
+    <h1>Upload New Clothing Item</h1>
+    <form action="wardrobe.html" method="post" enctype="multipart/form-data" class="upload-form">
+      <label for="file">Choose a photo from your device:</label>
+      <input type="file" id="file" name="file" accept="image/*" required />
+
+      <button type="submit" class="btn-primary">Upload</button>
+    </form>
+
+    <div class="upload-actions">
+      <a href="wardrobe.html" class="btn-outline">Back to Wardrobe</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 LookinAi. All rights reserved.</p>
+  </footer>
+</body>
+</html>
